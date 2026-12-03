@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f7fb" />
+    <meta name="description" content="A simple form to share your name, age, and a little more." />
+    <title>About You — Quick Questions</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="form-card" aria-labelledby="page-title">
+        <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> A QUICK INTRO</div>
+        <h1 id="page-title">Tell us about you</h1>
+        <p class="intro">Just a few simple questions. It only takes a minute.</p>
+
+        <form id="intro-form">
+          <div class="field">
+            <label for="name">What should we call you?</label>
+            <input id="name" name="name" type="text" placeholder="Your name" autocomplete="name" required maxlength="80" />
+          </div>
+
+          <div class="field">
+            <label for="age">How old are you?</label>
+            <input id="age" name="age" type="number" placeholder="Your age" min="1" max="120" inputmode="numeric" required />
+          </div>
+
+          <div class="field">
+            <label for="favorite">What’s something you enjoy? <span class="optional">OPTIONAL</span></label>
+            <input id="favorite" name="favorite" type="text" placeholder="Music, books, sports…" maxlength="120" />
+          </div>
+
+          <button type="submit">Send my answers <span aria-hidden="true">→</span></button>
+          <p class="privacy-note">Your answers stay in this browser and aren’t sent anywhere.</p>
+        </form>
+        <div id="success-message" class="success-message" role="status" aria-live="polite" hidden></div>
+      </section>
+      <footer>Made for getting to know each other <span aria-hidden="true">✦</span></footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
